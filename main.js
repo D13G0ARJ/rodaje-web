@@ -8,7 +8,7 @@ const make = (tag, props = {}, ...children) => {
 };
 const link = (element, text) => Object.assign(element, { href: chat(text), target: '_blank', rel: 'noopener' });
 
-document.getElementById('setup').hidden = Boolean(number);
+document.querySelectorAll('.soon').forEach((element) => { element.hidden = Boolean(number); });
 // Without a number there is nobody to write to, so the page offers no chat.
 document.querySelectorAll('[data-whatsapp]').forEach((element) => (number ? link(element, message) : element.remove()));
 

@@ -1,0 +1,7 @@
+{
+  "name": "rodaje-web",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "rolldown src/ribbon.js --file assets/ribbon.js --format iife --minify" },
+  "devDependencies": { "rolldown": "^1.0.0", "three": "0.188.0" }
+}

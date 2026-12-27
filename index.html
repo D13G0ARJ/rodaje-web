@@ -19,24 +19,28 @@
 </head>
 <body>
 <a class="skip" href="#sample">Ir a la muestra</a>
-<p id="setup" class="setup" hidden>Muy pronto podrás pedir tu video por WhatsApp desde aquí.</p>
-
-<header class="top wrap">
-  <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="34" height="34">Rodaje</a>
-  <nav aria-label="Secciones"><a href="#sample">Muestra</a><a href="#pricing">Precios</a><a href="#questions">Preguntas</a></nav>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect class="body" x="2" y="12" width="28" height="17" rx="4"/><g class="arm"><path d="M3 9.5 27.5 3l1.6 5.6L4.6 15z"/><path class="stripe" d="m8.3 8.1 4.1 4.8 4-1-4.1-4.9zM16.3 6l4.1 4.8 4-1-4.1-4.9z"/></g><path class="play" d="m13 17 7 3.7-7 3.7z"/></svg>Rodaje</a>
+    <nav aria-label="Secciones"><a href="#sample">Muestra</a><a href="#pricing">Precios</a><a href="#questions">Preguntas</a></nav>
+  </div>
 </header>
 
 <main id="top">
-  <section class="hero wrap">
-    <h1>Que tu equipo aprenda el sistema sin preguntarte a ti</h1>
-    <div>
-      <p>Hago videos narrados y manuales en PDF que enseñan tu sistema, tarea por tarea, con tu logo.</p>
-      <a class="button" data-whatsapp>Escribir por WhatsApp</a>
+  <section class="hero">
+    <div class="view">
+      <canvas id="reel" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <h1><span>Que tu equipo</span> <span>aprenda el sistema</span> <span>sin preguntarte a ti</span></h1>
+        <p>Hago videos narrados y manuales en PDF que enseñan tu sistema, tarea por tarea, con tu logo.</p>
+        <div class="actions"><a class="button light" href="#sample">Ver la muestra</a><a class="button ghost" data-whatsapp>Escribir por WhatsApp</a></div>
+      </div>
     </div>
   </section>
 
-  <section id="sample" class="sample wrap" aria-labelledby="sample-title">
+  <section id="sample" class="showing" aria-labelledby="sample-title">
     <h2 id="sample-title" class="hidden">Muestra</h2>
+    <div class="sample wrap">
     <div class="screen">
       <video id="video" src="assets/sample.mp4" poster="assets/poster.jpg" controls playsinline preload="metadata" width="1920" height="1080"></video>
       <p>Muestra completa, de 47 segundos. Taller Faro es un sistema inventado para enseñarla.</p>
@@ -55,26 +59,45 @@
         <li><button type="button" data-at="40.2">Anota siempre el nombre del cliente y el trabajo: con eso, cualquiera puede continuar.</button></li>
       </ol>
     </div>
+    </div>
   </section>
 
-  <section class="guide">
-    <div class="wrap">
-      <a class="pages" href="assets/sample-guide.pdf" target="_blank" rel="noopener" aria-label="Abrir el manual de muestra en PDF">
-        <img src="assets/guide-1.jpg" alt="Primera página del manual, con dos pasos ilustrados" width="744" height="1053" loading="lazy">
-        <img src="assets/guide-2.jpg" alt="" width="744" height="1053" loading="lazy">
-      </a>
-      <div>
-        <h2>El mismo recorrido, también por escrito</h2>
-        <p>Cada video viene con su manual: los mismos pasos y las mismas palabras, para imprimir o consultar sin sonido.</p>
-        <dl>
-          <div><dt>Video en alta calidad</dt><dd>1080p, con subtítulos incluidos</dd></div>
-          <div><dt>Video ligero</dt><dd>Para enviarlo por WhatsApp</dd></div>
-          <div><dt>Manual en PDF</dt><dd>Una imagen por paso, con lo importante marcado</dd></div>
-          <div><dt>Subtítulos aparte</dt><dd>Para YouTube o tu plataforma de cursos</dd></div>
-        </dl>
-        <a class="link" href="assets/sample-guide.pdf" target="_blank" rel="noopener">Abrir el manual de muestra (PDF)</a>
+  <section class="story" aria-labelledby="story-title">
+    <div class="view wrap">
+      <div class="telling">
+        <h2 id="story-title">Así se convierte una pantalla en una lección</h2>
+        <ol id="beats">
+          <li><h3>Se graba tu sistema de verdad</h3><p>Nada de diapositivas: el cursor recorre las mismas pantallas que usa tu equipo.</p></li>
+          <li><h3>Se marca lo que importa</h3><p>Cada campo se rodea justo cuando toca mirarlo.</p></li>
+          <li><h3>La voz lo explica</h3><p>Con los subtítulos puestos, para verlo también sin sonido.</p></li>
+          <li><h3>El mismo paso queda por escrito</h3><p>Con su imagen y sus palabras, en un manual para imprimir.</p></li>
+        </ol>
+      </div>
+      <div class="stage" id="stage" role="img" aria-label="Un formulario del sistema de muestra: el cursor señala el campo Cliente, se marca, aparece el subtítulo y el paso pasa a la página del manual.">
+        <img class="page" src="assets/guide-2.jpg" alt="" width="744" height="1053">
+        <div class="shot">
+          <img src="assets/screen-list.webp" alt="" width="1600" height="900">
+          <img class="form" src="assets/screen-form.webp" alt="" width="1600" height="900">
+          <span class="typed">Nadia Rey</span>
+          <span class="mark"><b>Cliente</b></span>
+          <span class="caption">En Cliente, escribe su nombre completo, para encontrarla después.</span>
+          <span class="cursor"><i></i><svg viewBox="0 0 24 24"><path d="M5 2v17l4.300-4 2.900 6.500 3.100-1.400-2.900-6.300H18z" fill="#111" stroke="#fff" stroke-width="1.400"/></svg></span>
+        </div>
       </div>
     </div>
+  </section>
+
+  <section class="files wrap">
+    <div>
+      <h2>Esto es lo que recibes</h2>
+      <a class="link" href="assets/sample-guide.pdf" target="_blank" rel="noopener">Abrir el manual de muestra (PDF)</a>
+    </div>
+    <dl>
+      <div><dt>Video en alta calidad</dt><dd>1080p, con subtítulos incluidos</dd></div>
+      <div><dt>Video ligero</dt><dd>Para enviarlo por WhatsApp</dd></div>
+      <div><dt>Manual en PDF</dt><dd>Una imagen por paso, con lo importante marcado</dd></div>
+      <div><dt>Subtítulos aparte</dt><dd>Para YouTube o tu plataforma de cursos</dd></div>
+    </dl>
   </section>
 
   <section class="steps wrap">
@@ -89,6 +112,7 @@
   <section id="pricing" class="pricing wrap">
     <h2>Precios</h2>
     <ul id="plans"></ul>
+    <p class="soon" hidden>Muy pronto podrás pedir tu video por WhatsApp desde aquí.</p>
     <noscript><p>Activa JavaScript para ver los precios.</p></noscript>
   </section>
 
@@ -105,14 +129,21 @@
 
   <section class="closing">
     <div class="wrap">
+      <div>
       <h2>¿Qué es lo que más te preguntan de tu sistema?</h2>
       <p>Cuéntamelo y te digo qué video lo resolvería.</p>
       <a class="button light" data-whatsapp>Escribir por WhatsApp</a>
+      <p class="soon" hidden>Muy pronto podrás escribirme por WhatsApp desde aquí.</p>
+      </div>
+      <svg viewBox="0 0 32 32" class="clapper" aria-hidden="true"><rect class="body" x="2" y="12" width="28" height="17" rx="4"/><g class="arm"><path d="M3 9.5 27.5 3l1.6 5.6L4.6 15z"/><path class="stripe" d="m8.3 8.1 4.1 4.8 4-1-4.1-4.9zM16.3 6l4.1 4.8 4-1-4.1-4.9z"/></g><path class="play" d="m13 17 7 3.7-7 3.7z"/></svg>
     </div>
   </section>
 </main>
 <footer class="wrap"><span>Rodaje, videos de capacitación y manuales</span></footer>
 <script src="config.js"></script>
 <script src="main.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
