@@ -1,7 +1,7 @@
 // Lo único que hay que tocar para cambiar el número o los precios.
 window.SITE = {
   // Número con código de país, solo cifras. Ejemplo: 584120000000
-  whatsapp: '',
+  whatsapp: '584149026516',
   currency: 'USD',
   plans: [
     {
