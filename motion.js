@@ -2,7 +2,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pick = (selector) => document.querySelector(selector);
 gsap.registerPlugin(ScrollTrigger);
 
-ScrollTrigger.create({ trigger: '.story', start: 'top 76px', endTrigger: 'body', end: 'bottom top', toggleClass: { targets: '.top', className: 'solid' } });
+ScrollTrigger.create({ trigger: '.sample', start: 'top 76px', endTrigger: 'body', end: 'bottom top', toggleClass: { targets: '.top', className: 'solid' } });
 
 // The 3D reel arrives after the page: the headline never waits for it.
 const reel = document.createElement('script');
@@ -35,7 +35,7 @@ function tellStory() {
   const beats = [...document.querySelectorAll('#beats li')];
 
   // Where the picture of this step sits in the manual page, as fractions of the page.
-  const slot = { left: .1344, top: .0902, width: .789 };
+  const slot = { left: .1361, top: .1105, width: .7866 };
   const pageWidth = () => page.offsetHeight * 744 / 1053;
   const resting = () => (stage.clientHeight - shot.offsetHeight) * (innerWidth > 1000 ? .5 : .15);
 
@@ -56,13 +56,13 @@ function tellStory() {
 
   // Four beats of one second each.
   line.set(shot, { y: resting }, 0)
-    .fromTo('.cursor', { left: '72%', top: '78%' }, { left: '9.3%', top: '33%', duration: .55 }, .05)
+    .fromTo('.cursor', { left: '52%', top: '78%' }, { left: '93.3%', top: '14.5%', duration: .55 }, .05)
     .fromTo('.cursor i', { scale: 0 }, { scale: 1.7, duration: .12, ease: 'power2.out' }, .62)
     .to('.cursor i', { scale: 1, duration: .12 }, .76)
     .fromTo('.form', { autoAlpha: 0 }, { autoAlpha: 1, duration: .1 }, .72)
-    .to('.cursor', { left: '50%', top: '38.4%', duration: .3 }, 1)
+    .to('.cursor', { left: '60.7%', top: '31.7%', duration: .3 }, 1)
     .fromTo('.mark', { autoAlpha: 0, scale: 1.25 }, { autoAlpha: 1, scale: 1, duration: .2, ease: 'power3.out' }, 1.28)
-    .fromTo('.typed', { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .3, ease: 'steps(9)' }, 1.55)
+    .fromTo('.typed', { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .3, ease: 'steps(8)' }, 1.55)
     .fromTo(caption, { autoAlpha: 0 }, { autoAlpha: 1, duration: .08 }, 2.02)
     .fromTo(words, { color: '#8fa0a6' }, { color: '#ffffff', duration: .04, stagger: .075, ease: 'none' }, 2.08)
     .to(caption, { autoAlpha: 0, duration: .1 }, 3.02)

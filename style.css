@@ -60,11 +60,11 @@ h1 { font-size: clamp(38px, 5.7vw, 92px); letter-spacing: -.045em; line-height: 
 .shot { position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 16 / 9; container-type: inline-size; border-radius: 1.4cqw; box-shadow: 0 30px 70px -20px #17212666; transform-origin: 0 0 }
 .shot > img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 12px }
 .page { position: absolute; top: 0; left: 50%; height: 100%; width: auto; translate: -50%; box-shadow: 0 24px 60px -20px #17212659; opacity: 0 }
-.typed { position: absolute; left: 34.9%; top: 35.21%; height: 6.39%; display: flex; align-items: center; font: 1.25cqw 'Segoe UI', sans-serif; color: #111; white-space: nowrap; clip-path: inset(0 0 0 0) }
-.mark { position: absolute; left: 33.1%; top: 34.1%; width: 33.8%; height: 8.6%; border: .32cqw solid #2563eb; border-radius: 1cqw; box-shadow: 0 0 0 .4cqw #2563eb55 }
+.typed { position: absolute; left: 36.6%; top: 29.51%; height: 4.4%; display: flex; align-items: center; font: .95cqw 'Segoe UI', sans-serif; color: #111; white-space: nowrap; clip-path: inset(0 0 0 0) }
+.mark { position: absolute; left: 35.35%; top: 28.82%; width: 50.78%; height: 5.79%; border: .32cqw solid #2563eb; border-radius: 1cqw; box-shadow: 0 0 0 .4cqw #2563eb55 }
 .mark b { position: absolute; left: -.3cqw; bottom: calc(100% + .3cqw); padding: .35cqw .9cqw; border-radius: .7cqw; background: #2563eb; color: #fff; font-size: 1.35cqw; line-height: 1.3 }
 .caption { position: absolute; left: 50%; bottom: 3.5%; translate: -50%; width: max-content; max-width: 46%; padding: .8cqw 1.4cqw; background: #1d272cf2; color: #fff; font-size: 2.1cqw; font-weight: 700; line-height: 1.35; text-align: center }
-.cursor { position: absolute; left: 50%; top: 38.4%; width: 3.2cqw; height: 3.2cqw } .cursor svg { position: absolute; left: -.6cqw; top: -.2cqw; width: 100% }
+.cursor { position: absolute; left: 60.7%; top: 31.7%; width: 3.2cqw; height: 3.2cqw } .cursor svg { position: absolute; left: -.6cqw; top: -.2cqw; width: 100% }
 .cursor i { position: absolute; left: -1.3cqw; top: -1.3cqw; width: 2.6cqw; height: 2.6cqw; border-radius: 50%; background: #ffd24a80; border: .15cqw solid #e6b422 }
 
 .files { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; padding-top: 120px } .files h2 { margin-bottom: 20px }
