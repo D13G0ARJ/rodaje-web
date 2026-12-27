@@ -1,0 +1,97 @@
+@font-face { font-family: 'Instrument Sans'; src: url(assets/font.woff2) format('woff2'); font-weight: 400 700; font-display: swap }
+:root { --ink: #172126; --soft: #4e5e64; --desk: #eaeef0; --line: #cfd8db; --petrol: #0b6b6f; --mist: #dcecec; font: 400 17px/1.55 'Instrument Sans', 'Segoe UI', sans-serif; color: var(--ink); background: #fff; scroll-behavior: smooth }
+* { box-sizing: border-box; margin: 0 }
+[hidden] { display: none !important }
+.wrap { width: min(1240px, 100% - 48px); margin-inline: auto }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -.02em; text-wrap: balance }
+h2 { font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -.03em }
+h3 { font-size: 20px }
+a { color: inherit }
+:focus-visible { outline: 3px solid var(--petrol); outline-offset: 3px; border-radius: 4px }
+section[id] { scroll-margin-top: 20px }
+.skip { position: absolute; left: -999px } .skip:focus { left: 16px; top: 16px; z-index: 2; padding: 10px; background: #fff }
+.setup { padding: 10px 24px; background: #ffe2a8; font-weight: 600; text-align: center }
+
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 24px; border: 2px solid var(--petrol); border-radius: 10px; background: var(--petrol); color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap }
+.button:hover { background: #08565a; border-color: #08565a }
+.button.plain { background: none; color: var(--petrol) } .button.plain:hover { background: var(--mist) }
+.button.light { background: #fff; border-color: #fff; color: var(--ink) } .button.light:hover { background: var(--mist) }
+.link { font-weight: 700; color: var(--petrol); text-underline-offset: 4px }
+
+.top { display: flex; align-items: center; justify-content: space-between; padding: 20px 0 }
+.brand { display: flex; align-items: center; gap: 11px; font-size: 23px; font-weight: 700; letter-spacing: -.02em; text-decoration: none }
+.top nav { display: flex; gap: 28px } .top nav a { font-weight: 600; text-decoration: none; padding: 6px 0 } .top nav a:hover { text-decoration: underline; text-underline-offset: 6px }
+
+.hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px 64px; align-items: end; padding: 34px 0 38px }
+h1 { font-size: clamp(38px, 5vw, 66px); letter-spacing: -.04em; line-height: 1.01; font-weight: 700 }
+.hero p { margin-bottom: 20px; font-size: 19px; color: var(--soft) }
+
+/* The sample is the page: picture on one side, sound on the other, like the script it was made from. */
+.sample { display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(280px, 1fr); border-radius: 14px; overflow: hidden; background: var(--ink); color: #fff }
+.screen video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #11151f }
+.screen p { padding: 12px 20px 14px; font-size: 15px; color: #b6c4c9 }
+.script { position: relative; display: flex; flex-direction: column; min-height: 0; border-left: 1px solid #35464d }
+.script h3 { padding: 18px 22px 12px; font-size: 17px; letter-spacing: 0 }
+.script ol { position: relative; flex: 1 1 0; overflow-y: auto; list-style: none; padding: 0 10px 14px; scrollbar-color: #55686f transparent }
+.script button { width: 100%; padding: 10px 12px; border: 0; border-radius: 8px; background: none; color: #b6c4c9; font: inherit; font-size: 16px; line-height: 1.45; text-align: left; cursor: pointer; transition: background .2s, color .2s }
+.script button:hover { color: #fff; background: #24333a }
+.script button[aria-current] { background: var(--petrol); color: #fff }
+.sample :focus-visible { outline-color: #7fd6d3; outline-offset: -3px }
+
+.guide { margin-top: 96px; background: var(--desk); overflow: clip }
+.guide .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center }
+.guide h2 + p { margin: 18px 0 26px; color: var(--soft); font-size: 18px; max-width: 32em }
+.pages { position: relative; align-self: end; height: 560px; display: block }
+.pages img { position: absolute; top: 56px; left: 0; width: 66%; height: auto; border: 1px solid var(--line); background: #fff }
+.pages img + img { left: 34%; top: 110px; box-shadow: -14px 0 30px rgba(23, 33, 38, .16) }
+.guide .wrap > div { padding: 72px 0 }
+dl { border-top: 1px solid var(--line); margin-bottom: 24px }
+dl div { display: grid; grid-template-columns: 12em 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line) }
+dt { font-weight: 700 } dd { color: var(--soft) }
+
+.steps, .pricing, .questions { padding-top: 96px }
+.steps ol { counter-reset: step; list-style: none; padding: 0; margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr) }
+.steps li { counter-increment: step; position: relative; padding: 52px 36px 0 0 }
+.steps li::before { content: counter(step); position: absolute; top: 0; left: 0; z-index: 1; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 700; font-size: 16px }
+.steps li:not(:last-child)::after { content: ''; position: absolute; top: 16px; left: 34px; right: 0; height: 2px; background: var(--line) }
+.steps p { margin-top: 8px; color: var(--soft); max-width: 24em }
+
+#plans { list-style: none; padding: 0; margin-top: 32px; border-top: 2px solid var(--ink) }
+#plans > li { display: grid; grid-template-columns: 1.1fr 1fr 390px; gap: 40px; align-items: center; padding: 30px 0; border-bottom: 1px solid var(--line) }
+#plans > .featured { background: var(--mist); margin-inline: -28px; padding-inline: 28px; border-radius: 14px; border-color: transparent }
+#plans h3 { font-size: 26px } #plans h3 + p { margin-top: 6px; color: var(--soft) }
+#plans ul { padding-left: 1.1em } #plans ul li::marker { color: var(--petrol) }
+.order { display: flex; align-items: center; justify-content: flex-end; gap: 28px }
+.price { font-weight: 600; color: var(--soft); white-space: nowrap } .price strong { margin-right: 5px; font-size: 44px; letter-spacing: -.04em; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums }
+.price.ask { font-size: 22px; color: var(--ink) }
+.order .button { width: 236px }
+
+.questions { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; padding-bottom: 96px }
+details { border-bottom: 1px solid var(--line) }
+summary { padding: 17px 0; font-weight: 700; font-size: 19px; cursor: pointer } summary::marker { color: var(--petrol) }
+details p { padding: 0 0 20px 21px; color: var(--soft); max-width: 38em }
+
+.closing { background: var(--petrol); color: #fff }
+.closing .wrap { padding: 72px 0; display: grid; gap: 16px; justify-items: start } .closing h2 { max-width: 16em } .closing p { font-size: 19px; margin-bottom: 10px }
+.closing :focus-visible { outline-color: #fff }
+footer { padding: 26px 0; color: var(--soft); font-size: 15px }
+
+@media (max-width: 1000px) {
+  .hero, .sample, .guide .wrap, .questions { grid-template-columns: minmax(0, 1fr) }
+  .script { border: 0; border-top: 1px solid #35464d } .script ol { flex: none; height: 232px }
+  .guide .wrap { gap: 0 } .guide .wrap > div { padding: 56px 0 24px; order: -1 } .pages { height: 420px; width: min(560px, 100%) } .pages img { top: 24px } .pages img + img { top: 64px }
+  #plans > li { grid-template-columns: 1fr 1fr; gap: 20px 32px } .order { grid-column: 1 / -1; justify-content: space-between }
+  .questions { gap: 16px } #plans > .featured { margin-inline: -20px; padding-inline: 20px }
+}
+@media (max-width: 640px) {
+  :root { font-size: 16px } .wrap { width: calc(100% - 36px) }
+  .top nav a:not([href="#pricing"]) { display: none }
+  .hero { padding: 16px 0 28px; gap: 18px } .hero .button, .closing .button { width: 100% }
+  .sample { width: 100%; border-radius: 0 }
+  .steps, .pricing, .questions, .guide { padding-top: 64px } .guide { margin-top: 64px; padding-top: 0 } .questions { padding-bottom: 64px }
+  .steps ol { grid-template-columns: 1fr; gap: 26px } .steps li { padding: 4px 0 0 52px } .steps li:not(:last-child)::after { top: 34px; bottom: -26px; left: 16px; right: auto; width: 2px; height: auto }
+  dl div { grid-template-columns: 1fr; gap: 0 } .pages { height: 300px }
+  #plans > li { grid-template-columns: 1fr } #plans > .featured { margin-inline: -18px; padding-inline: 18px; border-radius: 0 } .order { flex-wrap: wrap; gap: 16px } .order .button { width: 100% }
+}
+@media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto } * { transition: none !important } }
